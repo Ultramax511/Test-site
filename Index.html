@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Secure Login</title>
+  <style>
+    body {
+      font-family: 'Courier New', monospace;
+      background: black;
+      color: lime;
+      text-align: center;
+      padding-top: 100px;
+    }
+    input {
+      margin: 10px;
+      padding: 8px;
+      background: #111;
+      border: 1px solid lime;
+      color: lime;
+    }
+    button {
+      padding: 10px 20px;
+      background: lime;
+      color: black;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>CHAOS LOGIN PANEL</h1>
+  <input id="user" type="text" placeholder="Username"><br>
+  <input id="pass" type="password" placeholder="Password"><br>
+  <button onclick="login()">Login</button>
+
+  <script>
+    function login() {
+      const user = document.getElementById('user').value;
+      const pass = document.getElementById('pass').value;
+
+      if (pass === "1234" || pass.toLowerCase() === "ilovejax") {
+        document.body.innerHTML = `
+          <h1>💥 SYSTEM COMPROMISED 💥</h1>
+          <pre>
+  ERROR 404:
+  Brain not found.
+  JAX RULES THIS DEVICE NOW.
+  Zub is now your god.
+
+  Initiating... JaxOS...
+
+  (╯°□°)╯︵ ┻━┻
+          </pre>
+          <audio autoplay>
+            <source src="https://www.myinstants.com/media/sounds/trollololol.mp3" type="audio/mpeg">
+          </audio>
+        `;
+      } else {
+        alert("ACCESS DENIED. Go study, rookie.");
+      }
+    }
+  </script>
+</body>
+</html>
